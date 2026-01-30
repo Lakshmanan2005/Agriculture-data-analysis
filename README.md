@@ -1,4 +1,4 @@
-# Agriculture Data Analysis Project 🌾
+# Agriculture Data Analysis Project 
 
 ## Project Overview
 This project analyzes an agriculture dataset to understand crop production patterns, yield performance, and factors that influence agricultural output. The goal is to provide insights that help farmers, policymakers, and agribusiness stakeholders make data-driven decisions.
